@@ -8,8 +8,8 @@
 Math, Bit Manipulation, Recursion
 
 ### 🚀 Performance
-- **Runtime:** N/A
-- **Memory:** N/A
+- **Runtime:** 1 ms
+- **Memory:** 42.1 MB
 
 ---
 
@@ -19,7 +19,7 @@ Given an integer  `n` , return  *`true`  if it is a power of two. Otherwise, ret
 
 An integer  `n`  is a power of two, if there exists an integer  `x`  such that  `n == 2x` .
 
-OriginalJava **Example 1:**
+**Example 1:**
 
 ```
 Input: n = 1
