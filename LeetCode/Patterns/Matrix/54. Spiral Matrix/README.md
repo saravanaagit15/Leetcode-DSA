@@ -1,6 +1,6 @@
 # 📝 54. Spiral Matrix (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/spiral-matrix)
+🔗 [Problem Link](https://leetcode.com/problems/spiral-matrix/)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Java-blue)
 
@@ -17,7 +17,7 @@ Array, Matrix, Simulation
 
 Given an  `m x n`   `matrix` , return  *all elements of the*   `matrix`   *in spiral order* .
 
-OriginalJava **Example 1:**
+**Example 1:**
 
  ![image](https://assets.leetcode.com/uploads/2020/11/13/spiral1.jpg) 
 
