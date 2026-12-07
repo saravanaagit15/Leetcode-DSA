@@ -1,6 +1,6 @@
 # 📝 238. Product of Array Except Self (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/product-of-array-except-self)
+🔗 [Problem Link](https://leetcode.com/problems/product-of-array-except-self/)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Java-blue)
 
@@ -21,7 +21,7 @@ The product of any prefix or suffix of  `nums`  is  **guaranteed**  to fit in a 
 
 You must write an algorithm that runs in  `O(n)`  time and without using the division operation.
 
-OriginalJava **Example 1:**
+**Example 1:**
 
 ```
 Input: nums = [1,2,3,4]
