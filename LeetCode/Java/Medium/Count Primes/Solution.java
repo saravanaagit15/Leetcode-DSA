@@ -10,7 +10,7 @@ class Solution {
         {
             isprime[0]=false;
         }
-        if(n>1)
+        if(n>=)
         {
             isprime[1]=false;
         }
@@ -18,7 +18,7 @@ class Solution {
         {
             if(isprime[i])
             {
-                for(int j=i*i;j<n;j++)
+                for(int j=i*i;j<n;j+=1)
                 {
                     isprime[j]=false;
 
