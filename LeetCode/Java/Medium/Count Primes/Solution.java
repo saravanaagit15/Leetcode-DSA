@@ -10,7 +10,7 @@ class Solution {
         {
             isprime[0]=false;
         }
-        if(n>=)
+        if(n>2)
         {
             isprime[1]=false;
         }
