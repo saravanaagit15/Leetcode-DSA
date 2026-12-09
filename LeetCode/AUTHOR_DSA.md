@@ -113,7 +113,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ### 📂 MODULE  3.7: SUBARRAY & PREFIX INTUITION
 - [ ] Maximum Subarray
-- [x] [Find Pivot Index](./Java/Easy/724. Find Pivot Index/)
+- [x] [Find Pivot Index](./Java/Easy/Find Pivot Index/)
 - [x] [Product of Array Except Self](./Java/Medium/238. Product of Array Except Self/)
 - [ ] Partition Array Into Three Parts With Equal Sum
 
