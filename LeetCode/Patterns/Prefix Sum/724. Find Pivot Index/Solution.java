@@ -15,12 +15,14 @@ class Solution {
     }  
     for(int i=0;i<n;i++)
     {
-        leftsum+=nums[i];
+        rightsum=tot-leftsum-nums[i];
+
         if(leftsum==rightsum)
         {
             return i;
         }
-        rightsum=tot-leftsum;
+                leftsum+=nums[i];
+       
     }
     return -1;
     }
