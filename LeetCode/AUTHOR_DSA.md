@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 7 / 238 (2.9%)
+- **Completed:** 9 / 238 (3.8%)
 
 ---
 
@@ -112,7 +112,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] Maximum Gap
 
 ### 📂 MODULE  3.7: SUBARRAY & PREFIX INTUITION
-- [ ] Maximum Subarray
+- [x] [Maximum Subarray](./Java/Medium/Maximum Subarray/)
 - [x] [Find Pivot Index](./Java/Easy/724. Find Pivot Index/)
 - [x] [Product of Array Except Self](./Java/Medium/238. Product of Array Except Self/)
 - [ ] Partition Array Into Three Parts With Equal Sum
@@ -150,7 +150,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] Median of Two Sorted Arrays
 
 ### 📂 PART  2: SUBARRAYS, SUBSETS & KSUM This
-- [ ] Maximum Subarray
+- [x] [Maximum Subarray](./Java/Medium/Maximum Subarray/)
 - [ ] Subarray Sums Divisible by K
 - [ ] Subsets
 - [ ] Two Sum
