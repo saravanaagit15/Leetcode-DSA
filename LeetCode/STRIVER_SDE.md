@@ -23,7 +23,7 @@ Track your progress on the Striver's SDE Sheet top interview problems.
 
 ### 📂 Two Pointers & Hashing
 - [ ] Search a 2D Matrix
-- [x] [Pow(x, n)](./Java/Medium/Powx n/)
+- [x] [Pow(x, n)](./Java/Medium/50. Powx n/)
 - [ ] Majority Element
 - [ ] Majority Element II
 - [ ] Unique Paths
